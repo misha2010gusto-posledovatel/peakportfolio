@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peak — сайты, боты и CRM для малого бизнеса</title>
+  <meta name="description" content="Создаю сайты, Telegram-ботов и CRM для малого бизнеса. Сайты и лендинги от 10 000 ₽, поддержка после запуска.">
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Peak — сайты, боты и CRM для малого бизнеса">
+  <meta property="og:description" content="Создаю сайты, Telegram-ботов и CRM для малого бизнеса. Сайты и лендинги от 10 000 ₽.">
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("peak-theme"); } catch (e) {}
+      if (theme !== "dark" && theme !== "light") {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#121110" : "#faf9f6");
+    })();
+  </script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="Peak — на главную">
+        <span class="brand-lockup" aria-hidden="true">
+          <svg class="brand-mark" viewBox="0 0 96 64" focusable="false">
+            <circle class="logo-bg" cx="32" cy="32" r="32"/>
+            <path class="logo-p" fill-rule="evenodd" d="M20 14h14a12 12 0 0 1 0 24h-4v6l-10 8zM34 20a6 6 0 0 1 0 12h-4V20z"/>
+            <line class="logo-line" x1="64" y1="32" x2="84" y2="32"/>
+            <circle class="logo-dot" cx="88" cy="32" r="3"/>
+          </svg>
+        </span>
+        <span class="brand-name">Peak</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#tasks">Задачи</a>
+        <a href="#services">Услуги</a>
+        <a href="#process">Этапы</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Тёмная тема" aria-pressed="false">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a class="btn btn-small header-cta" href="#contact">Оставить заявку</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Меню</button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Мобильная навигация">
+        <a href="#tasks">Задачи</a>
+        <a href="#services">Услуги</a>
+        <a href="#process">Этапы</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contact">Контакты</a>
+        <a class="btn" href="#contact">Оставить заявку</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Сайты и автоматизация для вашего бизнеса<span class="h1-dot" aria-hidden="true"></span></h1>
+          <p class="hero-sub">Создаю сайты, ботов и CRM для малого бизнеса. Быстро, по понятной цене, с поддержкой после запуска.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Оставить заявку<span class="btn-dot" aria-hidden="true"></span></a>
+          </div>
+          <p class="hero-meta">Сайты и лендинги от 10 000 ₽ · Боты и CRM по договорённости</p>
+        </div>
+
+        <aside class="system-card" aria-label="Что связывает Peak">
+          <div class="system-head">
+            <span class="mono">Как это связано</span>
+            <span class="mono muted">Peak</span>
+          </div>
+          <ol class="system-list">
+            <li class="system-row">
+              <span class="system-num">01</span>
+              <span class="system-name">Сайт</span>
+              <span class="system-note">страница и форма</span>
+            </li>
+            <li class="system-row">
+              <span class="system-num">02</span>
+              <span class="system-name">Бот</span>
+              <span class="system-note">заявки и ответы</span>
+            </li>
+            <li class="system-row">
+              <span class="system-num">03</span>
+              <span class="system-name">CRM</span>
+              <span class="system-note">клиенты и статусы</span>
+            </li>
+          </ol>
+          <p class="system-foot"><span class="dot" aria-hidden="true"></span>Одна заявка проходит путь от сайта до CRM</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="tasks" aria-labelledby="tasks-title">
+      <div class="container section-grid">
+        <div class="section-head">
+          <span class="section-index">01</span>
+          <h2 id="tasks-title">Задачи, которые решаю</h2>
+        </div>
+        <div class="section-body">
+          <ol class="task-list">
+            <li class="task"><span class="task-num">01</span><p>Клиенты ищут вас в интернете, а сайта нет.</p></li>
+            <li class="task"><span class="task-num">02</span><p>Сайт есть, но с телефона им неудобно пользоваться.</p></li>
+            <li class="task"><span class="task-num">03</span><p>Заявки приходят в разные чаты и теряются.</p></li>
+            <li class="task"><span class="task-num">04</span><p>На один и те же вопросы приходится отвечать вручную.</p></li>
+            <li class="task"><span class="task-num">05</span><p>Клиенты и заказы живут в блокноте и переписках.</p></li>
+            <li class="task"><span class="task-num">06</span><p>Сайт открывается долго, и посетитель уходит.</p></li>
+          </ol>
+          <p class="section-note">Peak делает сайт, бота и CRM, которые убирают эту рутину: клиенту удобно, вам проще.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head section-head-wide">
+          <span class="section-index">02</span>
+          <h2 id="services-title">Услуги и цены</h2>
+          <p class="section-lead">Цены начинаются с «от». Точную стоимость скажу после короткого разговора: она зависит от объёма и материалов.</p>
+        </div>
+
+        <article class="service-main" aria-labelledby="service-main-title">
+          <div class="service-main-top">
+            <p class="tag"><span class="dot" aria-hidden="true"></span>Главная услуга</p>
+            <div class="service-main-title">
+              <h3 id="service-main-title">Создание сайтов и лендингов</h3>
+              <p class="price"><span class="price-prefix">от</span>10 000 <span class="price-unit">₽</span></p>
+            </div>
+          </div>
+
+          <div class="service-main-body">
+            <div class="service-main-facts">
+              <div class="fact">
+                <h4>Что это</h4>
+                <p>Лендинг или небольшой сайт с вашим текстом, дизайном и формой заявки.</p>
+              </div>
+              <div class="fact">
+                <h4>Задача</h4>
+                <p>Чтобы клиент с телефона понял, что вы делаете, и оставил контакт.</p>
+              </div>
+            </div>
+            <div class="service-main-includes">
+              <h4>Что входит</h4>
+              <ul class="dot-list">
+                <li>Разговор о бизнесе и структура страницы</li>
+                <li>Тексты и дизайн</li>
+                <li>Версии для телефона и компьютера</li>
+                <li>Форма заявки</li>
+                <li>Основа для поиска: заголовки, описания, скорость</li>
+                <li>Запуск и короткое объяснение, как всем пользоваться</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="service-main-foot">
+            <button class="btn btn-invert" type="button" data-service="site" data-service-label="Создание сайта или лендинга">Оставить заявку</button>
+            <p>Итоговая цена обсуждается лично</p>
+          </div>
+        </article>
+
+        <div class="service-grid">
+          <article class="service-card" aria-labelledby="service-bot-title">
+            <div class="service-card-head">
+              <h3 id="service-bot-title">Telegram-боты и автоматизация</h3>
+              <p class="service-price">по договорённости</p>
+            </div>
+            <p class="service-desc">Бот, который берёт на себя типовые действия в переписке.</p>
+            <dl class="micro-facts">
+              <div>
+                <dt>Задача</dt>
+                <dd>Быстрее отвечать клиентам и не терять заявки.</dd>
+              </div>
+              <div>
+                <dt>Что входит</dt>
+                <dd>Разбор сценария, сборка бота, подключение к сайту или CRM, проверка и запуск.</dd>
+              </div>
+            </dl>
+            <p class="service-example">Например: принимает заявку, отвечает на частые вопросы, передаёт заказ в чат или таблицу.</p>
+            <button class="link-btn" type="button" data-service="bot" data-service-label="Telegram-бот или автоматизация">Обсудить бота<span class="arrow" aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="service-card" aria-labelledby="service-crm-title">
+            <div class="service-card-head">
+              <h3 id="service-crm-title">CRM для малого бизнеса</h3>
+              <p class="service-price">по договорённости</p>
+            </div>
+            <p class="service-desc">Система, где хранятся клиенты, заявки и статусы.</p>
+            <dl class="micro-facts">
+              <div>
+                <dt>Задача</dt>
+                <dd>Чтобы заявки не терялись в переписках и было видно, что делать дальше.</dd>
+              </div>
+              <div>
+                <dt>Что входит</dt>
+                <dd>Подбор под ваш бизнес, настройка этапов и полей, подключение сайта и бота, короткое обучение.</dd>
+              </div>
+            </dl>
+            <button class="link-btn" type="button" data-service="crm" data-service-label="CRM для малого бизнеса">Обсудить CRM<span class="arrow" aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="service-card" aria-labelledby="service-support-title">
+            <div class="service-card-head">
+              <h3 id="service-support-title">Поддержка после запуска</h3>
+              <p class="service-price">14 дней бесплатно · дальше по договорённости</p>
+            </div>
+            <p class="service-desc">Помощь с сайтом после того, как он заработал.</p>
+            <dl class="micro-facts">
+              <div>
+                <dt>Входит</dt>
+                <dd>Исправление ошибок, небольшие правки текста и цен, помощь, если что-то перестало работать.</dd>
+              </div>
+              <div>
+                <dt>Не входит</dt>
+                <dd>Новые страницы, блоки и функции, перенос на другой домен или хостинг, продвижение в поиске.</dd>
+              </div>
+            </dl>
+            <button class="link-btn" type="button" data-service="support" data-service-label="Поддержка после запуска">Обсудить поддержку<span class="arrow" aria-hidden="true">→</span></button>
+          </article>
+        </div>
+
+        <!-- Демо-проекты: раздел добавим, когда появятся примеры.
+             Над каждым примером — пометка «Демонстрационный проект». -->
+      </div>
+    </section>
+
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="container section-grid">
+        <div class="section-head">
+          <span class="section-index">03</span>
+          <h2 id="why-title">Почему Peak</h2>
+        </div>
+        <div class="section-body">
+          <dl class="why-list">
+            <div class="why-row">
+              <dt>Сроки</dt>
+              <dd>Срок согласуется до начала работы.</dd>
+            </div>
+            <div class="why-row">
+              <dt>Цена</dt>
+              <dd>Стоимость обсуждается заранее. Без согласования она не меняется.</dd>
+            </div>
+            <div class="why-row">
+              <dt>Поддержка</dt>
+              <dd>После запуска помогаю с правками и неполадками.</dd>
+            </div>
+            <div class="why-row">
+              <dt>Прямая связь</dt>
+              <dd>Вы общаетесь с исполнителем, без посредников.</dd>
+            </div>
+            <div class="why-row">
+              <dt>Основа для поиска</dt>
+              <dd>Сайт готовится так, чтобы поисковые системы могли его правильно читать.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container section-grid">
+        <div class="section-head">
+          <span class="section-index">04</span>
+          <h2 id="process-title">Этапы работы</h2>
+        </div>
+        <ol class="step-list">
+          <li class="step">
+            <span class="step-num">01</span>
+            <div class="step-body">
+              <h3>Заявка</h3>
+              <p>Пишете через форму, на почту или в Telegram.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <div class="step-body">
+              <h3>Разговор</h3>
+              <p>Уточняю задачу: нужен сайт, бот, CRM или всё вместе.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <div class="step-body">
+              <h3>Цена и срок</h3>
+              <p>Согласуем до начала работы. Без согласования они не меняются.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">04</span>
+            <div class="step-body">
+              <h3>Работа</h3>
+              <p>Структура, тексты, дизайн и сборка. Показываю первую версию.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">05</span>
+            <div class="step-body">
+              <h3>Правки</h3>
+              <p>Вы говорите, что поправить, я вношу изменения.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">06</span>
+            <div class="step-body">
+              <h3>Запуск</h3>
+              <p>Публикуем, подключаю форму, проверяю телефон и компьютер.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">07</span>
+            <div class="step-body">
+              <h3>Поддержка</h3>
+              <p>14 дней бесплатно помогаю с правками и неполадками. Дальше по договорённости.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container section-grid">
+        <div class="section-head">
+          <span class="section-index">05</span>
+          <h2 id="faq-title">Частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Сколько стоит сайт?</summary>
+            <div class="faq-answer"><p>Сайт или лендинг — от 10 000 ₽. Итоговая цена зависит от объёма: количества страниц, форм и материалов. Точную цену скажу после короткого разговора.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Сколько стоит бот или CRM?</summary>
+            <div class="faq-answer"><p>По договорённости: зависит от задачи. Опишите, что нужно, и я назову цену.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Сколько времени это займёт?</summary>
+            <div class="faq-answer"><p>Зависит от объёма и того, как быстро соберём материалы. Точный срок скажу до начала работы.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Что входит в бесплатную поддержку?</summary>
+            <div class="faq-answer"><p>14 дней после запуска: исправляю ошибки, правлю текст и цены, помогаю, если что-то не работает. Новые страницы и функции обсуждаем отдельно.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>У меня нет текстов и фото. Что делать?</summary>
+            <div class="faq-answer"><p>Это нормально. Помогу собрать тексты из того, что вы расскажете о бизнесе. Фото можно взять ваши или простые изображения.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Будет ли сайт первым в поиске?</summary>
+            <div class="faq-answer"><p>Первые места я не обещаю. Готовлю сайт так, чтобы поисковики могли его правильно читать, а для роста нужны время, контент и ссылки.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Вы работаете в моём городе?</summary>
+            <div class="faq-answer"><p>Работаю удалённо, по всей России. Общаемся в почте или Telegram.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Как оставить заявку?</summary>
+            <div class="faq-answer"><p>Через форму на этой странице, по почте <a href="mailto:make911gtrmoney@gmail.com">make911gtrmoney@gmail.com</a> или в Telegram <a href="https://t.me/peakcase">@peakcase</a>.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <div class="section-head section-head-stack">
+              <span class="section-index">06</span>
+              <h2 id="contact-title">Оставить заявку</h2>
+            </div>
+            <p class="contact-lead">Напишите пару слов о задаче. Отвечу лично.</p>
+
+            <dl class="contact-list">
+              <div class="contact-row">
+                <dt>Почта</dt>
+                <dd><a href="mailto:make911gtrmoney@gmail.com">make911gtrmoney@gmail.com</a></dd>
+              </div>
+              <div class="contact-row">
+                <dt>Telegram</dt>
+                <dd><a href="https://t.me/peakcase">@peakcase</a></dd>
+              </div>
+            </dl>
+
+            <p class="contact-note">14 дней после запуска помогаю с правками и неполадками.</p>
+          </div>
+
+          <div class="form-card" id="form">
+            <div class="form-head">
+              <span class="mono">Форма заявки</span>
+              <span class="mono muted" id="selected-service" aria-live="polite">Услуга не выбрана</span>
+            </div>
+
+            <div class="form-embed">
+              <iframe id="yandex-form" title="Форма заявки Peak" loading="lazy" hidden></iframe>
+              <div class="form-fallback" id="form-fallback">
+                <p class="form-fallback-title">Форма скоро появится</p>
+                <p>Пока напишите на почту или в Telegram — отвечу лично.</p>
+                <p class="form-fallback-links"><a href="mailto:make911gtrmoney@gmail.com">make911gtrmoney@gmail.com</a><span aria-hidden="true">·</span><a href="https://t.me/peakcase">@peakcase</a></p>
+              </div>
+            </div>
+
+            <p class="form-consent-note">Данные использую только для ответа на заявку. <a href="privacy.html">Политика конфиденциальности</a></p>
+            <p class="form-consent-note">Форма не открылась? Напишите на <a href="mailto:make911gtrmoney@gmail.com">make911gtrmoney@gmail.com</a> или в <a href="https://t.me/peakcase">@peakcase</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="brand brand-invert" href="index.html" aria-label="Peak — на главную">
+            <span class="brand-lockup" aria-hidden="true">
+              <svg class="brand-mark" viewBox="0 0 96 64" focusable="false">
+                <circle class="logo-bg" cx="32" cy="32" r="32"/>
+                <path class="logo-p" fill-rule="evenodd" d="M20 14h14a12 12 0 0 1 0 24h-4v6l-10 8zM34 20a6 6 0 0 1 0 12h-4V20z"/>
+                <line class="logo-line" x1="64" y1="32" x2="84" y2="32"/>
+                <circle class="logo-dot" cx="88" cy="32" r="3"/>
+              </svg>
+            </span>
+            <span class="brand-name">Peak</span>
+          </a>
+          <p class="footer-tagline">Сайты, боты и CRM для малого бизнеса</p>
+        </div>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="#tasks">Задачи</a>
+          <a href="#services">Услуги</a>
+          <a href="#process">Этапы</a>
+          <a href="#faq">Вопросы</a>
+          <a href="#contact">Контакты</a>
+          <a href="privacy.html">Политика конфиденциальности</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Peak</span>
+        <span class="footer-contacts"><a href="mailto:make911gtrmoney@gmail.com">make911gtrmoney@gmail.com</a> · <a href="https://t.me/peakcase">@peakcase</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
